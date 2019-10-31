@@ -36,7 +36,34 @@ From the splash page, the user can choose Patient or Doctor as their path into t
 
 * The doctor can view all (their) patients and select one to view their appointment history, and open one to view its details (as above).
 
-### Database ###
+
+## NPM Modules ##
+
+### Dependencies ###
+
+"license": "ISC",
+  "dependencies": {
+    "dotenv": "^8.0.0",
+    "express": "^4.17.0",
+    "express-handlebars": "^3.1.0",
+    "mysql2": "^1.6.5",
+    "nodemailer": "^6.3.1",
+    "sequelize": "^5.8.6"
+  },
+
+### DevDependencies ###
+
+  "devDependencies": {
+    "chai": "^4.2.0",
+    "chai-http": "^4.3.0",
+    "cross-env": "^5.2.0",
+    "eslint": "^5.16.0",
+    "eslint-config-prettier": "^4.3.0",
+    "mocha": "^6.1.4",
+    "prettier": "^1.17.1"
+  }
+
+## Database ##
 
 **Connection Setup**
 
@@ -72,13 +99,21 @@ To setup a connection to JawsDB from your local environment, use the following W
 
 ### Model files ###
 
-(TK)
+appointment.js
+patient.js
+doctor.js
+review.js
+discipline.js
 
 ## Views ##
 
 (TK)
 
 ## Routing ##
+
+(TK)
+
+## Javascript ##
 
 (TK)
 
