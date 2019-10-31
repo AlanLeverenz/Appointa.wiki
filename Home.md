@@ -86,6 +86,6 @@ To setup a connection to JawsDB from your local environment, use the following W
 
 (TK)
 
-## Images, Icons, Glyphs ##
+#### Images, Icons, Glyphs ####
 
 (TK)
