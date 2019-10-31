@@ -64,7 +64,28 @@ To setup a connection to JawsDB from your local environment, use the following W
 
 (TK)
 
+### Model files ###
+
+(TK)
+
+## Views ##
+
+(TK)
+
 ## Routing ##
 
 (TK)
 
+## Style Guidelines ##
+
+#### Handlebar layouts ####
+
+(TK)
+
+#### CSS Features ####
+
+(TK)
+
+## Images, Icons, Glyphs ##
+
+(TK)
