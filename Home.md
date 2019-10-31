@@ -100,10 +100,11 @@ To setup a connection to JawsDB from your local environment, use the following W
 ### Model files ###
 
 * appointment.js
-* patient.js
-* doctor.js
-* review.js
 * discipline.js
+* doctor.js
+* patient.js
+* review.js
+
 
 ## Views ##
 
