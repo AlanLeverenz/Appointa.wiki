@@ -24,6 +24,8 @@ From the splash page, the user can choose Patient or Doctor as their path into t
 
 * If the patient has an account they can view their appointment results by logging in and opening the appointment.
 
+* The patient can post a review. 
+
 **What the doctor can do**
 
 * Review appointment requests and reply back, confirming the patient's request or suggesting another date/time.
@@ -32,7 +34,7 @@ From the splash page, the user can choose Patient or Doctor as their path into t
 
 * The doctor can update the appointment at any time, which also results in an email notification to the patient. For example, the doctor may receive test results to share and ask that the patient return for another visit.
 
-* The doctor can view all appointments and choose one to open to view its layout. 
+* The doctor can view all (their) patients and select one to view their appointment history, and open one to view its details (as above).
 
 ### Database ###
 
