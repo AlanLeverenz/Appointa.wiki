@@ -6,7 +6,7 @@ The app for Project-Two is called **Appointa**.
 
 From the splash page, the user can choose Patient or Doctor as their path into the app. 
 
-### What the patient can do
+### What the patient can do (use cases)
 
 * Allows patients to request an appointment with a medical office. If they wish, they can choose to have an account created for them. If so, they enter a password.
 
@@ -22,11 +22,15 @@ From the splash page, the user can choose Patient or Doctor as their path into t
 
 * If the patient has an account they can view their appointment results by logging in and opening the appointment.
 
-### What the doctor can do
+### What the doctor can do (use cases)
 
 * Review appointment requests and reply back, confirming the patient's request or suggesting another date/time.
 
-* During or after the appointment, the doctor can enter instructions to the patient, such as a return visit date, medications, and comments.
+* During or after the appointment, the doctor can enter instructions to the patient, such as a return visit date, medications, and comments, and post it. The server sends an email to the patient with the appointment summary and results. 
+
+* The doctor can update the appointment at any time, which also results in an email notification to the patient. For example, the doctor may receive test results to share and ask that the patient return for another visit.
+
+* The doctor can view all appointments and choose one to open to view its layout. 
 
 ### Database ###
 
@@ -56,5 +60,11 @@ To setup a connection to JawsDB from your local environment, use the following W
 `Port: 3306`
 
 
+### Database schema ###
 
+(TK)
+
+## Routing ##
+
+(TK)
 
