@@ -117,8 +117,8 @@ Columns:
 * updatedAt DATE (generated during Sync)
 
 Associations: 
-Appointment.belongsTo.Patient
-Appointment.belongsTo.Doctor
+* Appointment.belongsTo.Patient
+* Appointment.belongsTo.Doctor
 
 **Patients**
 * ID (generated during Sync)
@@ -135,9 +135,9 @@ Appointment.belongsTo.Doctor
 * updatedAt DATE (generated during Sync)
 
 Associations: 
-Patient.hasMany.Appointment
-Patient.hasMany.Doctor
-Patient.hasMany.Review
+* Patient.hasMany.Appointment
+* Patient.hasMany.Doctor
+* Patient.hasMany.Review
 
 **Doctors**
 * ID (generated during Sync)
@@ -153,8 +153,8 @@ Patient.hasMany.Review
 * updatedAt DATE (generated during Sync)
 
 Associations: 
-Doctor.hasMany.Patient
-Doctor.hasMany.Appointment
+* Doctor.hasMany.Patient
+* Doctor.hasMany.Appointment
 
 **Reviews**
 * ID (generated during Sync)
@@ -165,7 +165,7 @@ Doctor.hasMany.Appointment
 * updatedAt DATE (generated during Sync)
 
 Associations:
-Review.hasOne.Patient
+* Review.hasOne.Patient
 
 
 ### Model files ###
