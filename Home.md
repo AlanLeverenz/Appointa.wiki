@@ -6,7 +6,9 @@ The app for Project-Two is called **Appointa**.
 
 From the splash page, the user can choose Patient or Doctor as their path into the app. 
 
-### What the patient can do (use cases)
+### Use Cases
+
+**What the patient can do**
 
 * Allows patients to request an appointment with a medical office. If they wish, they can choose to have an account created for them. If so, they enter a password.
 
@@ -22,7 +24,7 @@ From the splash page, the user can choose Patient or Doctor as their path into t
 
 * If the patient has an account they can view their appointment results by logging in and opening the appointment.
 
-### What the doctor can do (use cases)
+**What the doctor can do**
 
 * Review appointment requests and reply back, confirming the patient's request or suggesting another date/time.
 
