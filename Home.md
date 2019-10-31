@@ -177,7 +177,7 @@ Review.hasOne.Patient
 * review.js
 
 
-## Layouts, Views (Handlebars) ##
+## Views (Handlebars) ##
 
 (TK)
 
