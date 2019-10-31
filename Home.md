@@ -36,6 +36,8 @@ From the splash page, the user can choose Patient or Doctor as their path into t
 
 ### Database ###
 
+**Connection Setup**
+
 The project MySQL database is stored in the Heroku db environment as an add-on, called JAWSDB. The project template given to us already has a **config.js** file in the models folder set to connect to it through an environment variable: 
 
 `  "production": {`
