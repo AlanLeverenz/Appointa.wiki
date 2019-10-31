@@ -95,7 +95,78 @@ To setup a connection to JawsDB from your local environment, use the following W
 
 ### Database schema ###
 
-(TK)
+_Note: Associations will auto-generate foreignKey columns during Sync_
+
+**Appointments**
+
+Columns:
+* ID (generated during Sync)
+* requested_date DATE
+* approved_date DATE
+* approved_time TIME
+* patient_request STRING
+* doctor_response STRING
+* symptoms STRING
+* examination STRING
+* test_results STRING
+* diagnosis STRING
+* medications STRING
+* treatment_plan STRING
+* forward_to_billing BOOLEAN
+* createdAt DATE (generated during Sync)
+* updatedAt DATE (generated during Sync)
+
+Associations: 
+Appointment.belongsTo.Patient
+Appointment.belongsTo.Doctor
+
+**Patients**
+* ID (generated during Sync)
+* firstname STRING
+* lastname STRING
+* email STRING
+* phone STRING
+* username STRING
+* password STRING
+* account_id INTEGER
+* insurance_provider STRING
+* insurance_group_id STRING
+* createdAt DATE (generated during Sync)
+* updatedAt DATE (generated during Sync)
+
+Associations: 
+Patient.hasMany.Appointment
+Patient.hasMany.Doctor
+Patient.hasMany.Review
+
+**Doctors**
+* ID (generated during Sync)
+* firstname STRING
+* lastname STRING
+* discipline STRING
+* email STRING
+* phone STRING
+* username STRING
+* password STRING
+* account_id INTEGER
+* createdAt DATE (generated during Sync)
+* updatedAt DATE (generated during Sync)
+
+Associations: 
+Doctor.hasMany.Patient
+Doctor.hasMany.Appointment
+
+**Reviews**
+* ID (generated during Sync)
+* name STRING
+* review STRING
+* stars INTEGER
+* createdAt DATE (generated during Sync)
+* updatedAt DATE (generated during Sync)
+
+Associations:
+Review.hasOne.Patient
+
 
 ### Model files ###
 
