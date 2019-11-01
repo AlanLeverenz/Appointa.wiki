@@ -10,15 +10,35 @@ From the splash page, the user can choose Patient or Doctor as their path into t
 
 **What the patient can do**
 
-* Allows patients to request an appointment with a medical office. If they wish, they can choose to have an account created for them. If so, they enter a password.
+RAFAEL
+user-entry-flow
 
-* The UI allows the patient to select from a list of services (medical disciplines) to help find the right doctor.   If they don't know they can describe their symptoms. 
+route 1 splash page. go the patient home page.
+route 2 register/sign in POST
+route 3 go to the dashboard
 
-* The UI lists available appointment dates and times, which may also be dependent on the doctor's availability. For simplicity sake, each appointment is scheduled for one hour.
+( dashboard has icons : list of appointments, button to request, profile )
 
-* When the post is made, the server sends the doctor an email notification with a link to the appointment details.
+user-request-appt
 
-* When an appointment is granted by the doctor, the patient receives an email notification verifying the appointment, with the date, location, and instructions. The user can cancel the appointment by replying to the email. They can also cancel the appointment from their account.
+REQUEST FOR APPT - ALAN
+route 5 select a doctor GET 
+route 6 request an appointment POST
+route 7 get the availability list response
+
+doctor-signin - ARIEL
+
+ALAN - ANGEL
+route 8 user makes a selection POST
+route 9 automated emails to doctor and user PUSH
+
+* register for an account
+* select the doctor (server responds with a route)
+* request from a list of available office time per doctor
+* make a selection and the appointment record is written to the database.
+* post to the server to set the appointment
+* the doctor receives an email notification from the server
+* the patient receives an email verifying the appointment. 
 
 * After the appointment the patient receives an email summarizing the results of the visit, i.e., doctor's instructions, test results, medications, etc.
 
@@ -101,11 +121,10 @@ _Note: Associations will auto-generate foreignKey columns during Sync_
 
 Columns:
 * ID (generated during Sync)
-* requested_date DATE
-* approved_date DATE
-* approved_time TIME
-* patient_request STRING
-* doctor_response STRING
+* appointment_date DATE
+* appointment_time TIME
+* purpose_of_visit STRING
+* doctor_email_response STRING
 * symptoms STRING
 * examination STRING
 * test_results STRING
@@ -113,6 +132,7 @@ Columns:
 * medications STRING
 * treatment_plan STRING
 * forward_to_billing BOOLEAN
+* comments
 * createdAt DATE (generated during Sync)
 * updatedAt DATE (generated during Sync)
 
@@ -126,6 +146,10 @@ Associations:
 * lastname STRING
 * email STRING
 * phone STRING
+* address
+* city
+* state
+* zip
 * username STRING
 * password STRING
 * account_id INTEGER
@@ -137,10 +161,14 @@ Associations:
 Associations: 
 * Patient.hasMany.Appointment
 * Patient.hasMany.Doctor
-* Patient.hasMany.Review
+
 
 **Doctors**
 * ID (generated during Sync)
+* address 
+* city
+* state
+* zipcode
 * firstname STRING
 * lastname STRING
 * discipline STRING
