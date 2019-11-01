@@ -4,58 +4,40 @@ The app for Project-Two is called **Appointa**.
 
 ## What Appointa does
 
-From the splash page, the user can choose Patient or Doctor as their path into the app. 
-
 ### Use Cases
 
 **What the patient can do**
 
-RAFAEL
-user-entry-flow
+From the splash page, the user selects Patient or Doctor as their entry into the app.
 
-route 1 splash page. go the patient home page.
-route 2 register/sign in POST
-route 3 go to the dashboard
+PATIENT ENTRY
+1. in the next page the patient either signs in or creates an account
+2. if they choose to create an account a form appears:
+   a. they enter patient account information
+   b. when submitted, the sign-in page loads again
+3. after signing in the server loads the patient dashboard page
+4. the dashboard allows the patient to:
+   a. view a list of previous appointments
+   b. request an appointment
+   c. view/edit their account profile
+5. if they chose to request an appointment:
+   a. a form appears to be filled out
+   b. when submitted, the server responds with a list of available appointment dates and times
+   c. the user selects the date/time they prefer and submit their choice
+   d. when posted, the server response is to push notification emails to the doctor and the patient. 
 
-( dashboard has icons : list of appointments, button to request, profile )
-
-user-request-appt
-
-REQUEST FOR APPT - ALAN
-route 5 select a doctor GET 
-route 6 request an appointment POST
-route 7 get the availability list response
-
-doctor-signin - ARIEL
-
-ALAN - ANGEL
-route 8 user makes a selection POST
-route 9 automated emails to doctor and user PUSH
-
-* register for an account
-* select the doctor (server responds with a route)
-* request from a list of available office time per doctor
-* make a selection and the appointment record is written to the database.
-* post to the server to set the appointment
-* the doctor receives an email notification from the server
-* the patient receives an email verifying the appointment. 
-
-* After the appointment the patient receives an email summarizing the results of the visit, i.e., doctor's instructions, test results, medications, etc.
-
-* If the patient has an account they can view their appointment results by logging in and opening the appointment.
-
-* The patient can post a review. 
-
-**What the doctor can do**
-
-* Review appointment requests and reply back, confirming the patient's request or suggesting another date/time.
-
-* During or after the appointment, the doctor can enter instructions to the patient, such as a return visit date, medications, and comments, and post it. The server sends an email to the patient with the appointment summary and results. 
-
-* The doctor can update the appointment at any time, which also results in an email notification to the patient. For example, the doctor may receive test results to share and ask that the patient return for another visit.
-
-* The doctor can view all (their) patients and select one to view their appointment history, and open one to view its details (as above).
-
+DOCTOR ENTRY
+1. in the next page the doctor either signs in or creates an account
+2. if they choose to create an account a form appears:
+   a. they enter doctor account information
+   b. when submitted, the sign-in page loads again
+3. after signing in the server loads the doctor dashboard page
+4. the dashboard allows the doctor to:
+   a. view a list of appointments
+      1. the doctor can select an appointment to view/edit
+   b. view a list of patients
+      2. the doctor can view a history of the patient's appointments
+   c. view/edit their account profile
 
 ## NPM Modules ##
 
