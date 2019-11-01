@@ -13,31 +13,33 @@ From the splash page, the user selects Patient or Doctor as their entry into the
 PATIENT ENTRY
 1. in the next page the patient either signs in or creates an account
 2. if they choose to create an account a form appears:
-   a. they enter patient account information
-   b. when submitted, the sign-in page loads again
+   1. they enter patient account information
+   2. when submitted, the sign-in page loads again
 3. after signing in the server loads the patient dashboard page
 4. the dashboard allows the patient to:
-   a. view a list of previous appointments
-   b. request an appointment
-   c. view/edit their account profile
-5. if they chose to request an appointment:
-   a. a form appears to be filled out
-   b. when submitted, the server responds with a list of available appointment dates and times
-   c. the user selects the date/time they prefer and submit their choice
-   d. when posted, the server response is to push notification emails to the doctor and the patient. 
-
+   1. view a list of previous appointments:
+      1. the patient can click on an appointment to view the details.
+   2. request an appointment:
+      1. a form appears to be filled out
+      2. when submitted, the server responds with a list of available appointment dates and times
+      3. the user selects the date/time they prefer and submit their choice
+      4. when posted, the server response is to push notification emails to the doctor and the patient.
+   3. view/edit their account profile:
+      1. after editing, the patient clicks the submit button to update the database.
+ 
 DOCTOR ENTRY
 1. in the next page the doctor either signs in or creates an account
 2. if they choose to create an account a form appears:
-   a. they enter doctor account information
-   b. when submitted, the sign-in page loads again
+   1. they enter doctor account information
+   2. when submitted, the sign-in page loads again
 3. after signing in the server loads the doctor dashboard page
 4. the dashboard allows the doctor to:
-   a. view a list of appointments
+   1. view a list of appointments:
       1. the doctor can select an appointment to view/edit
-   b. view a list of patients
-      2. the doctor can view a history of the patient's appointments
-   c. view/edit their account profile
+   2. view a list of patients:
+      1. the doctor can view a history of the patient's appointments
+   3. view/edit their account profile:
+      1. when finished editing, a submit button updates the database.
 
 ## NPM Modules ##
 
