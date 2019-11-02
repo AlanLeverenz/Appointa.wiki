@@ -199,8 +199,6 @@ Associations:
 
 ## Routes ##
 
-(TK)
-
 ## Style Guidelines ##
 
 #### Handlebar layouts ####
