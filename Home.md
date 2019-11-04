@@ -6,7 +6,7 @@ The app for Project-Two is called **Appointa**.
 
 ### Use Cases
 
-**What the patient can do**
+**What the user can do**
 
 From the splash page, the user selects Patient or Doctor as their entry into the app.
 
