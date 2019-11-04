@@ -195,18 +195,18 @@ Main.handlebars
 
 Here is a draft outline of the view pages and a brief outline of their actions, url’s, routes and db queries: 
 
-__SPLASH PAGE =======================__
+SPLASH PAGE =======================
 
 * Route URL: “/”
 * View file: “index.handlebars”
-
+\n
 * Link: Patient
 * User: Click to render the “a-patient.handlebars” view file
 * Route URL: “/patient”
 * Route file: “a-patient-route.js”
 * DB query: “findAll appointments referenced by the patientID”
 * Javascript: append each appointment item to a list
-
+\n
 * Link: Doctor
 * User: Click to render the “a-doctor.handlebars” view file
 * Route URL: “/doctor”
