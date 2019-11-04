@@ -106,7 +106,7 @@ Columns:
 * medications STRING
 * treatment_plan STRING
 * forward_to_billing BOOLEAN
-* status
+* status STRING (restricted to New, Confirmed, or Cancelled)
 * createdAt DATE (generated during Sync)
 * updatedAt DATE (generated during Sync)
 * PatientId
@@ -122,10 +122,10 @@ Associations:
 * lastname STRING
 * email STRING
 * phone STRING
-* address
-* city
-* state
-* zip
+* address STRING
+* city STRING
+* state STRING
+* zip STRING
 * username STRING
 * password STRING
 * account_id INTEGER
@@ -140,15 +140,15 @@ Associations:
 
 **Doctors**
 * ID (generated during Sync)
-* address 
-* city
-* state
-* zipcode
 * firstname STRING
 * lastname STRING
 * discipline STRING
 * email STRING
 * phone STRING
+* address STRING
+* city STRING
+* state STRING
+* zipcode STRING
 * username STRING
 * password STRING
 * account_id INTEGER
@@ -192,7 +192,7 @@ Main.handlebars
 * r-patient-profile-route.js
 * a-doctor-edit-appt.js
 
-## View & Routes Overview ##
+## View & Routes Summary ##
 
 Here is a draft outline of the view pages and a brief outline of their actions, url’s, routes and db queries:
 
