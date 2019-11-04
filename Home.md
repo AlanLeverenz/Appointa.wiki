@@ -207,7 +207,7 @@ SPLASH PAGE ===========================
 1. DB query: “findAll appointments referenced by the patientID”
 1. Javascript: append each appointment item to a list
 
-*LINK: "Doctor"
+* LINK: "Doctor"
 1. User: Click to render the “a-doctor.handlebars” view file
 1. Route URL: “/doctor”
 1. Route file: “a-doctor-route.js”
