@@ -25,10 +25,11 @@ PATIENT ENTRY
  
 DOCTOR ENTRY
 1. As there is no sign-in or register option, the user selects a doctor from a list provided by the database and clicks on the Next button.
-2. Each appointment in the list is href'd. Clicking on the appointment will display its details.
-   1. In the details there is a Confirm button and a Return button (returns to the previous page)
+2. A list of the doctor's appointments appears (if any). 
+3. Each appointment in the list is href'd. Clicking on the appointment will display its details.
+   1. In the details there is a Confirm button and a Return button (returns to the previous page).
    2. The Confirm button changes the status of the appointment (status="confirmed"). The server notifies the patient via email.
-3. After the appointment, the doctor can go back and edit the details of the appointment record. The appointment appears as an editable form.
+4. After the appointment, the doctor can go back and edit the details of the appointment record. The appointment appears as an editable form.
 
 ## NPM Modules ##
 
