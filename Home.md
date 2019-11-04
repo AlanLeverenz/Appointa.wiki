@@ -200,19 +200,19 @@ SPLASH PAGE ===========================
 * Route URL: “/”
 * View file: “index.handlebars”
 
-1. LINK: "Patient"
+* LINK: "Patient"
 1. User: Click to render the “a-patient.handlebars” view file
 1. Route URL: “/patient”
 1. Route file: “a-patient-route.js”
 1. DB query: “findAll appointments referenced by the patientID”
 1. Javascript: append each appointment item to a list
 
-2. LINK: "Doctor"
-2. User: Click to render the “a-doctor.handlebars” view file
-2. Route URL: “/doctor”
-2. Route file: “a-doctor-route.js”
-2. DB query: “findAll appointments referenced by doctorID”
-2. Javascript: append each appointment item to a list
+*LINK: "Doctor"
+1. User: Click to render the “a-doctor.handlebars” view file
+1. Route URL: “/doctor”
+1. Route file: “a-doctor-route.js”
+1. DB query: “findAll appointments referenced by doctorID”
+1. Javascript: append each appointment item to a list
 
 PATIENT PAGE =======================
  
