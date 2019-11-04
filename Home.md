@@ -11,35 +11,24 @@ The app for Project-Two is called **Appointa**.
 From the splash page, the user selects Patient or Doctor as their entry into the app.
 
 PATIENT ENTRY
-1. in the next page the patient either signs in or creates an account
-2. if they choose to create an account a form appears:
-   1. they enter patient account information
-   2. when submitted, the sign-in page loads again
-3. after signing in the server loads the patient dashboard page
-4. the dashboard allows the patient to:
-   1. view a list of previous appointments:
-      1. the patient can click on an appointment to view the details.
-   2. request an appointment:
-      1. a form appears to be filled out
-      2. when submitted, the server responds with a list of available appointment dates and times
-      3. the user selects the date/time they prefer and submit their choice
-      4. when posted, the server response is to push notification emails to the doctor and the patient.
-   3. view/edit their account profile:
-      1. after editing, the patient clicks the submit button to update the database.
+1. As there is no sign-in or register option, the user selects a patient from a list provided by the database and clicks on the Next button.
+2. In the next page (patient dashboard), the patient sees:
+   1. A list of their appointments (id=PatientId), if any.
+   2. A Request button to request an appointment.
+      1. A form appears with a Submit button to create the appointment record.
+      2. The appointment list is updated with the new appointment. 
+      3. The server sends an email to the doctor selected in the appointment form (status="new").
+      4. The server also sends a notification email to the patient that an appointment was requested.
+   3. Each appointment in the list is href'd. Clicking on the appointment will display its details.
+      1. In the details there is a Cancel button and a Return button (returns to the previous page)
+      2. The Cancel button changes the status of the appointment. The server notifies the doctor via email.
  
 DOCTOR ENTRY
-1. in the next page the doctor either signs in or creates an account
-2. if they choose to create an account a form appears:
-   1. they enter doctor account information
-   2. when submitted, the sign-in page loads again
-3. after signing in the server loads the doctor dashboard page
-4. the dashboard allows the doctor to:
-   1. view a list of appointments:
-      1. the doctor can select an appointment to view/edit
-   2. view a list of patients:
-      1. the doctor can view a history of the patient's appointments
-   3. view/edit their account profile:
-      1. when finished editing, a submit button updates the database.
+1. As there is no sign-in or register option, the user selects a doctor from a list provided by the database and clicks on the Next button.
+2. Each appointment in the list is href'd. Clicking on the appointment will display its details.
+   1. In the details there is a Confirm button and a Return button (returns to the previous page)
+   2. The Confirm button changes the status of the appointment. The server notifies the patient via email.
+3. After the appointment, the doctor can go back and edit the details of the appointment record. The appointment appears as an editable form.
 
 ## NPM Modules ##
 
@@ -187,6 +176,7 @@ a-patient.handlebars
 a-doctor.handlebars
 a-patient-request-form.handlebars
 r-patient-profile.handlebars
+a-doctor-edit.handlebars
 
 ### Route Files ###
 
@@ -199,6 +189,7 @@ a-request-route.js
 a-confirm-route.js
 a-cancel-route.js
 r-patient-profile-route.js
+a-doctor-edit-appt.js
 
 ## View & Routes Overview ##
 
@@ -276,7 +267,13 @@ Route action: Update appointment (status=”confirm”)
 PATIENT PROFILE DETAILS ========================
 
 View file: r-patient-profile.handlebars
+(more TK)
 
+DOCTOR EDIT APPOINTMENT ===========================
+
+View file: a-doctor-edit-appt.handlebars
+Route file: a-doctor-edit-appt.js
+(more TK)
 
 ## Style Guidelines ##
 
