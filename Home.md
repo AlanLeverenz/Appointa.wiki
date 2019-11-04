@@ -193,9 +193,9 @@ Main.handlebars
 
 ## View & Routes Overview ##
 
-Here is a draft outline of the view pages and a brief outline of their actions, url’s, routes and db queries: 
+Here is a draft outline of the view pages and a brief outline of their actions, url’s, routes and db queries:
 
-SPLASH PAGE =======================
+SPLASH PAGE ===========================
 
 * Route URL: “/”
 * View file: “index.handlebars”
