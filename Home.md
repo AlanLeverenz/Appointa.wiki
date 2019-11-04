@@ -171,109 +171,107 @@ Main.handlebars
 
 ### View Files ###
 
-index.handlebars
-a-patient.handlebars
-a-doctor.handlebars
-a-patient-request-form.handlebars
-r-patient-profile.handlebars
-a-doctor-edit.handlebars
+* index.handlebars
+* a-patient.handlebars
+* a-doctor.handlebars
+* a-patient-request-form.handlebars
+* r-patient-profile.handlebars
+* a-doctor-edit.handlebars
 
 ### Route Files ###
 
-index.js
-a-patient-route.js
-a-doctor-route.js
-a-patient-appt-route.js
-a-doctor-appt-route.js
-a-request-route.js
-a-confirm-route.js
-a-cancel-route.js
-r-patient-profile-route.js
-a-doctor-edit-appt.js
+* index.js
+* a-patient-route.js
+* a-doctor-route.js
+* a-patient-appt-route.js
+* a-doctor-appt-route.js
+* a-request-route.js
+* a-confirm-route.js
+* a-cancel-route.js
+* r-patient-profile-route.js
+* a-doctor-edit-appt.js
 
 ## View & Routes Overview ##
 
-“APPOINTA” VIEW / ROUTE STRUCTURE
-
 Here is a draft outline of the view pages and a brief outline of their actions, url’s, routes and db queries: 
 
-SPLASH PAGE =======================
+__SPLASH PAGE =======================__
 
-Route URL: “/”
-View file: “index.handlebars”
+* Route URL: “/”
+* View file: “index.handlebars”
 
-Link: Patient
-User: Click to render the “a-patient.handlebars” view file
-Route URL: “/patient”
-Route file: “a-patient-route.js”
-DB query: “findAll appointments referenced by the patientID”
-Javascript: append each appointment item to a list
+* Link: Patient
+* User: Click to render the “a-patient.handlebars” view file
+* Route URL: “/patient”
+* Route file: “a-patient-route.js”
+* DB query: “findAll appointments referenced by the patientID”
+* Javascript: append each appointment item to a list
 
-Link: Doctor
-User: Click to render the “a-doctor.handlebars” view file
-Route URL: “/doctor”
-Route file: “a-doctor-route.js”
-DB query: “findAll appointments referenced by doctorID”
-Javascript: append each appointment item to a list
+* Link: Doctor
+* User: Click to render the “a-doctor.handlebars” view file
+* Route URL: “/doctor”
+* Route file: “a-doctor-route.js”
+* DB query: “findAll appointments referenced by doctorID”
+* Javascript: append each appointment item to a list
 
 PATIENT PAGE =======================
  
-View file: “a-patient.handlebars”
-Description: List of appointments (if any) and a button to request an appointment.
-Button: Request
-Link: Each list item has a link to the Appointment record detail
-Link action URL: “/appointment/patient/:id”
-Route file: "a-patient-appt-route.js"
-Sort: DATETIME Desc
-Search status field (options are: new, confirmed, cancelled)
+* View file: “a-patient.handlebars”
+* Description: List of appointments (if any) and a button to request an appointment.
+* Button: Request
+* Link: Each list item has a link to the Appointment record detail
+* Link action URL: “/appointment/patient/:id”
+* Route file: "a-patient-appt-route.js"
+* Sort: DATETIME Desc
+* Search status field (options are: new, confirmed, cancelled)
 
 DOCTOR PAGE =======================
 
-View file: “a-doctor.handlebars”
-Description: List of appointments (if any)
-Link: Each list item has a link to the Appointment record detail
-Link action URL: “/appointment/doctor/:id”
-Route file: "a-doctor-appt-route.js"
-Sort: DATETIME Desc
-Search status field (options are: new, confirmed, cancelled)
+* View file: “a-doctor.handlebars”
+* Description: List of appointments (if any)
+* Link: Each list item has a link to the Appointment record detail
+* Link action URL: “/appointment/doctor/:id”
+* Route file: "a-doctor-appt-route.js"
+* Sort: DATETIME Desc
+* Search status field (options are: new, confirmed, cancelled)
 
 PATIENT REQUEST APPOINTMENT FORM =======================
 
-View file: “a-patient-request-form.handlebars”
-Description: Request appointment form
-Button: Submit
-Button action URL: “/request”
-Route file: "a-request-route.js"
-Route action: CREATE record in the database. (status=“new”)
+* View file: “a-patient-request-form.handlebars”
+* Description: Request appointment form
+* Button: Submit
+* Button action URL: “/request”
+* Route file: "a-request-route.js"
+* Route action: CREATE record in the database. (status=“new”)
 
 APPOINTMENT DETAILS (PATIENT) =======================
 
-View file: “a-patient-show-appointment.handlebars”
-Description: Selected fields of the appointment
-Button: Cancel
-Button action URL: “/cancel/:id”
-Route file: "a-cancel-route.js"
-Route action: Destroy appointment
+* View file: “a-patient-show-appointment.handlebars”
+* Description: Selected fields of the appointment
+* Button: Cancel
+* Button action URL: “/cancel/:id”
+* Route file: "a-cancel-route.js"
+* Route action: Destroy appointment
 
 APPOINTMENT DETAILS (DOCTOR) =======================
 
-View file: “a-doctor-appointment.handlebars”
-Description: Selected fields of the appointment
-Button: Confirm
-Button action URL: /confirm/:id”
-Route file: "a-confirm-route.js"
-Route action: Update appointment (status=”confirm”)
+* View file: “a-doctor-appointment.handlebars”
+* Description: Selected fields of the appointment
+* Button: Confirm
+* Button action URL: /confirm/:id”
+* Route file: "a-confirm-route.js"
+* Route action: Update appointment (status=”confirm”)
 
 PATIENT PROFILE DETAILS ========================
 
-View file: r-patient-profile.handlebars
-(more TK)
+* View file: r-patient-profile.handlebars
+* (more TK)
 
 DOCTOR EDIT APPOINTMENT ===========================
 
-View file: a-doctor-edit-appt.handlebars
-Route file: a-doctor-edit-appt.js
-(more TK)
+* View file: a-doctor-edit-appt.handlebars
+* Route file: a-doctor-edit-appt.js
+* (more TK)
 
 ## Style Guidelines ##
 
